@@ -1,0 +1,9 @@
+token_*.json
+extracted_token.json
+session.json
+browser_profile/
+*.png
+venv/
+__pycache__/
+*.pyc
+.env
